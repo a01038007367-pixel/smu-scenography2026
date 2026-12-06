@@ -112,6 +112,7 @@ const DESIGNER_DATA = {
       ["#8. 혁명의 발코니", "민중 앞에 선 순간, 객실에서 연기하던 이미지가 현실의 권력이 된다."],
       ["#9. 묘지 객실", "경찰청장은 죽음으로 자신의 이미지를 완성하고, 이르마는 모텔의 불을 끄며 의식놀이를 끝낸다."],
       ],
+       youtube: "https://youtu.be/uiwvtnW432k",
     },
     // ── Scenic 05 ─────────── 사진 폴더: images/designer/scenic/05/
     {
@@ -535,7 +536,7 @@ const DESIGNER_DATA = {
       ["#4. 수용 공간", "생존이라는 공통된 목적 아래 인간의 욕망과 본능이 충돌하며 기존의 규범이 무너지는 공간"],
       ["#5.격리시설 내부 연결부", "무너진 구조 사이로 이어지는 계단과 통로, 질서를 잃은 공간 속에서 불안이 증폭되는 지점"],
       ],
-      youtube: "https://www.youtube.com/?app=desktop&hl=ko&gl=KR",
+      youtube: "https://www.youtube.com/watch?v=2CoFXB2v8-s",
     },
     // ── Production 02 ─────────── 사진 폴더: images/designer/production/02/
     {
@@ -556,7 +557,7 @@ const DESIGNER_DATA = {
       ["#4. 부부의 공간", "가정을 지키려는 잡아 당기는 구조의 공간"],
       ["#5. 잠식된 가정", "서서히 그들의 욕망에 잠식 되어가는 가정"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/xjtFXK9-rYk",
     },
     // ── Production 03 ─────────── 사진 폴더: images/designer/production/03/
     {
@@ -577,7 +578,7 @@ const DESIGNER_DATA = {
       ["#4. 베라의 침실", "높고 가느다란 창과 홀로 놓인 침대가 대비를 이루며, 넓은 공간 속 고립감을 드러낸다."],
       ["#5. 다이닝룸", "열 개의 병정인형과 길게 늘어선 의자, 반복되는 수직 벽면이 질서 속에 불안을 감춘다."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/GkfcaT7HfIk?si=ifTzwTA6nnJUaULr",
     },
     // ── Production 04 ─────────── 사진 폴더: images/designer/production/04/
     {
@@ -597,7 +598,7 @@ const DESIGNER_DATA = {
       ["#4. 수연의 방", "환상의 근원"],
       ["#5. 수미의 집", "환상의 완성"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/cn5QeoMsGAI",
     },
     // ── Production 05 ─────────── 사진 폴더: images/designer/production/05/
     {
@@ -618,7 +619,7 @@ const DESIGNER_DATA = {
       ["#4. 비달의 저택 복도", "비달 대위의 냉혹함과 대비되는 인간적 온기를 부드러운 곡선과 생체막의 질감으로 표현한 공간"],
       ["#5. 오필리아의 화장실", "오필리아가 현실의 억압에서 벗어나, 환상의 세계와 현실이 맞닿는 비밀스러운 공간"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/E72PLSjjE9w",
     },
     // ── Production 06 ─────────── 사진 폴더: images/designer/production/06/
     {
@@ -639,7 +640,7 @@ const DESIGNER_DATA = {
       ["#4. 올라프 저택의 다이닝룸", "자신의 능력과 존재를 과장하며 권력을 드러내려는 과장된 크기의 넓고 긴 식탁"],
       ["#5. 올라프 저택의 중앙 홀", "불쾌하고 압박스러운 공간"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/Os6CEssJiAY?si=ICo4OI2iaYdVYX9x",
     },
     // ── Production 07 ─────────── 사진 폴더: images/designer/production/07/
     {
@@ -660,7 +661,7 @@ const DESIGNER_DATA = {
       ["#4. Will Ye Go, Lassie Go?", "뱀파이어의 위험한 제안. 뱀파이어의 변주가 이끌어낸 몽환적인 신비로움."],
       ["#5. Sinners", "혈투 끝에 맞이한 태양과 소멸."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/Ct3Xu1EqS6o",
     },
     // ── Production 08 ─────────── 사진 폴더: images/designer/production/08/
     {
@@ -681,7 +682,7 @@ const DESIGNER_DATA = {
       ["#4. 타카베의 집", "익숙한 공간에 번져가는 균열과 내면의 동요. 날카롭게 솟구치는 초록빛, 억눌린 본성의 분출."],
       ["#5. 바쿠로 집단의 폐건물", "끝없는 공허를 가르는 균열, 억눌린 본성과의 조우."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/VmzHImVbsWI",
     },
     // ── Production 09 ─────────── 사진 폴더: images/designer/production/09/
     {
@@ -702,7 +703,7 @@ const DESIGNER_DATA = {
       ["#4. 마네킹 작업실", "병구가 이해할 수 없는 인간을 해체하고 자신의 감정과 논리로 다시 조립하는 공간"],
       ["#5. 화학 연구소", "공간 자체가 감시와 통제의 위계를 만들며 병구의 공간과 정반대의 방식으로 질서를 보여주는 공간"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/4ulvcOjepdM",
     },
     // ── Production 10 ─────────── 사진 폴더: images/designer/production/10/
     {
@@ -723,7 +724,7 @@ const DESIGNER_DATA = {
       ["#4.이드의 인공 정원", "이드가 지워온 것들이 사라지지 않고 식물과 빛이 된 비밀 정원. 존재해선 안 될 것들로 가득해, 가장 아름다운 곳."],
       ["#5.검은 숲", "대재앙 이후 방치된 땅에 돋아난, 아무도 설계하지 않은 숲. 통제가 닿지 않는 곳, 감춰진 진실이 드러나기 시작한다."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/iAZGDvFM45w",
     },
     // ── Production 11 ─────────── 사진 폴더: images/designer/production/11/
     {
@@ -744,7 +745,7 @@ const DESIGNER_DATA = {
       ["#4. 스펙터 마을", "멈춘 듯한 시간 속에서 빛과 기억이 겹치며, 고요한 공간은 새 생명력으로 다시 살아나 오래 머문다."],
       ["#5. 침실", "사랑과 기억이 머무는 방, 투명한 곡선과 따뜻한 빛이 마지막 순간까지 감싸며 끝나지 않을 이야기로 이어진다."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/vzuD_QNojrM",
     },
     // ── Production 12 ─────────── 사진 폴더: images/designer/production/12/
     {
@@ -765,7 +766,7 @@ const DESIGNER_DATA = {
       ["#4. C폐쇄 병동 수감공간", "고요히 차오른 물 위에, 맞물린 두 세계의 균형이 마주하며 침묵 속 마음은 아무도 건지지 못한 채 심연 깊이 숨을 죽인다."],
       ["#5. 현실과 망상의 저울질, 기괴한 연결", "마주한 자아의 깊은 무의식속, 오랫동안 외면하고 은폐해 온 최종 진실과 마지막으로 대면하러 가는 고독한 도달점."],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/XD-fbAzFiiY",
     },
     // ── Production 13 ─────────── 사진 폴더: images/designer/production/13/
     {
@@ -786,7 +787,7 @@ const DESIGNER_DATA = {
       ["#4. 연구실 시설 2 : 중앙 통제실", "질서 정연한 감시 콘솔 위로 가시 아치가 천장을 장악하며, 과학적 통제 시스템이 본능에 잠식되는 공간이다."],
       ["#5. 연구실 시설 3 : 실험실", "중앙 체어를 조여드는 핏빛 막과 날카로운 가시 형상 속에서, 피실험자가 포식자로 역전되는 전복을 완성한다."],
       ],
-      youtube: "",
+      youtube: "https://www.youtube.com/watch?v=b9TUkIpEVwo",
     },
     // ── Production 14 ─────────── 사진 폴더: images/designer/production/14/
     {
@@ -807,7 +808,7 @@ const DESIGNER_DATA = {
       ["#4. 잠식된 폴의 방", "이식된 타인의 기억들이 폴의 방을 뒤덮어, 나와 타인의 경계가 무너진 곳"],
       ["#5. 폴의 기억 정원", "뒤엉킨 타인의 기억 공간들 사이, 폴의 유일한 진짜 기억인 피아노가 잠들어 있는 곳"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/B0Bo4dFv4Rk?si=ukVGx3R3g6BGd7-8",
     },
     // ── Production 15 ─────────── 사진 폴더: images/designer/production/15/
     {
@@ -828,7 +829,7 @@ const DESIGNER_DATA = {
       ["#4. 침실", "가족의 불안과 무력감이 짙어지며 고립과 공포가 극대화되는 공간"],
       ["#5. 오두막 구덩이", "벗어날 수 없는 운명에 갇힌 존재들의 몸부림을 형상화한 공간"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/IJpajzD-Mqw",
     },
     // ── Production 16 ─────────── 사진 폴더: images/designer/production/16/
     {
@@ -849,7 +850,7 @@ const DESIGNER_DATA = {
       ["#4. 페이퍼스트리트 하우스 - 재조립된 내면", "나레이터의 머릿속처럼 분절된 조각들이 억지로 이어 붙여진 공간"],
       ["#5. 파이트존 - 해방의 착각", "고통을 통해 해방을 느끼지만 집단의 신념에 점차 잠식되는 공간"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/-N8YNMABoLU",
     },
     // ── Production 17 ─────────── 사진 폴더: images/designer/production/17/
     {
@@ -870,7 +871,7 @@ const DESIGNER_DATA = {
       ["#4. 상부 통로", "굴절유리 너머 자신을 바라보는 사람들과 마주한 저스틴, 압박감과 공포가 더해지는 순간"],
       ["#5 알렉스의 방", "굴절유리가 방을 밀어붙이듯 좁히고, 계단 없는 주홍색 난간이 전시된 방"],
       ],
-      youtube: "",
+      youtube: "https://youtu.be/DK552oEYmSE?si=xssRfxSutuO-SS3j",
     },
   ],
 };
